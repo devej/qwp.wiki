@@ -1,4 +1,4 @@
-This is a solution to the Quant Wall Problem or The Crackless Wall Problem
+## One possible solution to the Quant Wall Problem or The Crackless Wall Problem
 
 It is also found in Project Euler #215, Crack Free Walls. See https://projecteuler.net/problem=215
 
